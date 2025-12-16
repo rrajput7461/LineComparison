@@ -9,5 +9,8 @@ public class Line {
         if (obj == null || getClass() != obj.getClass()) return false;
         Line other = (Line) obj;
         return Double.compare(this.length, other.length) == 0;
-        }
+    }
+    public int compareTo(Line other) {
+        return Double.compare(this.length, other.length);
+    }
 }
